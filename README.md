@@ -1,6 +1,6 @@
 # hwlevel-p0-fix
 
-Redmi Note 10S (rosemary / secret, MT6785) cihazlarında `+ENVSIGERR: 1` sebebiyle mobil radyonun ~5 saniye sonra kapanmasını, `IMEI0 null` ve radyo kapanma sorununu çöleyen Magisk modülü.
+Redmi Note 10S (rosemary / secret, MT6785) cihazlarında `+ENVSIGERR: 1` sebebiyle mobil radyonun ~5 saniye sonra kapanmasını, `IMEI0 null` ve radyo kapanma sorununu çözen Magisk modülü.
 
 ## Sorun
 
