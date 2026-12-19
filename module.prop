@@ -1,0 +1,7 @@
+id=hwlevel_p0_fix
+name=Redmi Note 10S (rosemary/secret) HWLevel P0 Radio Fix
+version=v1.0
+versionCode=1
+author=mehmetdemir-tr
+description=Fixes radio power-off (+ENVSIGERR: 1) on hwlevel=MP devices by spoofing ro.boot.hwlevel=P0 in post-fs-data before RIL starts.
+
