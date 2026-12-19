@@ -31,37 +31,7 @@ Bu Magisk modülü, `post-fs-data.sh` aşamasında (RIL başlatılmadan önce) `
 > **Not:** `ro.boot.hwlevel` bootloader/kernel cmdline'dan (`androidboot.hwlevel=MP`) gelmesi nedeniyle normal `setprop` ile değiştirilemez. Magisk'in `resetprop` komutu, `/data` üzerindeki prop alanını override ederek bunu geçici kalıcı olarak çözer.
 
 ## Kurulum
-
-### 1. Modül zip'ini oluştur (eğer kaynak dosyalarınız varsa)
-
-Klasör yapısı şöyledir:
-
-```
-hwlevel-p0-fix/
-├── module.prop
-├── post-fs-data.sh
-└── META-INF/
-    └── com/
-        └── google/
-            └── android/
-                ├── update-binary
-                └── updater-script (#MAGISK)
-```
-
-Zip oluşturmak için:
-
-```powershell
-# Windows PowerShell örneği
-Set-Location 'A:\home\mehmetdemir-tr\hwlevel-p0-fix'
-python -c "
-import zipfile
-z = zipfile.ZipFile('hwlevel-p0-fix.zip', 'w', zipfile.ZIP_DEFLATED)
-for f in ['module.prop','post-fs-data.sh','META-INF/com/google/android/update-binary','META-INF/com/google/android/updater-script']:
-    z.write(f)
-z.close()
-print('Zip olusturuldu: hwlevel-p0-fix.zip')
-"
-```
+**1. Kaynak kodu indirin**
 
 ### 2. Modülü Magisk'a yükle
 
@@ -118,7 +88,3 @@ resetprop -n ro.boot.hwlevel P0
 - Modül Magisk gerektirir; bootloader kilitli cihazlarda Magisk kurmak için kilidin açılması gerekebilir (veri silinir).
 - Yedek almayı unutma. Yazardan kaynaklanabilecek herhangi bir sorumluluk kabul edilmemektedir.
 - Kendi cihazın üzerinde denemen ve sorumluluğunu alמנak şartıyla kullanım önerilir.
-
-## Lisans
-
-MIT
