@@ -87,4 +87,4 @@ resetprop -n ro.boot.hwlevel P0
 - Bu modül `ro.boot.hwlevel` özelliğini `P0` olarak değiştirir. Bu, cihazın engineering moduna geçtiği anlamına gelebilir; garantiyi etkileyebilir.
 - Modül Magisk gerektirir; bootloader kilitli cihazlarda Magisk kurmak için kilidin açılması gerekebilir (veri silinir).
 - Yedek almayı unutma. Yazardan kaynaklanabilecek herhangi bir sorumluluk kabul edilmemektedir.
-- Kendi cihazın üzerinde denemen ve sorumluluğunu alמנak şartıyla kullanım önerilir.
+- Kendi cihazın üzerinde denemen ve sorumluluğunu kabul etmek şartıyla kullanım önerilir.
